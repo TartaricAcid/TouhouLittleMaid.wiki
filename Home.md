@@ -1,1 +1,1 @@
-Welcome to the TouhouLittleMaid wiki!
+欢迎来到 TouhouLittleMaid wiki 页面！
