@@ -4,4 +4,4 @@
 [**4. 自定义香霖堂村民交易**](https://github.com/TartaricAcid/TouhouLittleMaid/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E9%A6%99%E9%9C%96%E5%A0%82%E6%9D%91%E6%B0%91%E4%BA%A4%E6%98%93)      
 [**5. 自定义符卡**](https://github.com/TartaricAcid/TouhouLittleMaid/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E7%AC%A6%E5%8D%A1%E6%95%99%E7%A8%8B)        
 [**6. 自定义抽卡**](https://github.com/TartaricAcid/TouhouLittleMaid/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8A%BD%E5%8D%A1%E6%A6%82%E7%8E%87)       
-[**6. 自定义祭坛合成**](https://github.com/TartaricAcid/TouhouLittleMaid/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E7%A5%AD%E5%9D%9B%E5%90%88%E6%88%90)
+[**7. 自定义祭坛合成**](https://github.com/TartaricAcid/TouhouLittleMaid/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E7%A5%AD%E5%9D%9B%E5%90%88%E6%88%90)
