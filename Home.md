@@ -1,1 +1,1 @@
-欢迎来到 TouhouLittleMaid wiki 页面！
+wiki 页面已迁移，请访问 <http://tlmwiki.cfpa.team/> 
